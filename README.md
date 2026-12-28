@@ -1,57 +1,110 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Balaji Bathini</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=balajibathini"><img src="https://www.gitskins.com/api/section/stats?username=balajibathini&theme=github-dark&mode=dark" alt="balajibathini's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=balajibathini&theme=nightowl&hide_border=true&cache_seconds=86400" alt="balajibathini's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=balajibathini&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=balajibathini&theme=github-dark&mode=dark" alt="Balaji Bathini's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=balajibathini&theme=github-dark&mode=dark" alt="balajibathini's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=balajibathini&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=balajibathini&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=balajibathini&theme=github-dark&mode=dark" />
-</picture>
-
 <div align="center">
-  <!---->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080b14,35:7f1018,70:d71920,100:f6b93b&height=220&section=header&text=BALAJI%20BATHINI&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MARK%20LXXXV%20%7C%20DEVELOPER%20MODE%20ACTIVATED&descAlignY=58&descSize=17" width="100%" alt="Iron Man themed header" />
+
+# 🔴 A R C  ·  R E A C T O R  ·  O N L I N E
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2500&pause=900&color=F6B93B&center=true&vCenter=true&width=700&lines=Initializing+J.A.R.V.I.S.+interface...;Building+the+future%2C+one+commit+at+a+time.;Full+Stack+%7C+Cloud+%7C+DevOps;Sometimes+you+gotta+run+before+you+can+walk." alt="Animated developer introduction" />
+
+![Profile views](https://komarev.com/ghpvc/?username=balajibathini&label=SUIT%20VISITORS&color=bd2026&style=for-the-badge)
+[![GitHub followers](https://img.shields.io/github/followers/balajibathini?label=ALLIES&style=for-the-badge&color=f6b93b&labelColor=171717)](https://github.com/balajibathini?tab=followers)
+[![GitHub stars](https://img.shields.io/github/stars/balajibathini?affiliations=OWNER%2CCOLLABORATOR&label=STARS&style=for-the-badge&color=bd2026&labelColor=171717)](https://github.com/balajibathini?tab=repositories)
+
 </div>
 
-<p align="center"><sub>Balaji Bathini · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=balajibathini">GitSkins</a></sub></p>
+---
+
+## 🦾 `01 // SUIT IDENTIFICATION`
+
+```yaml
+pilot: Balaji Bathini
+callsign: Iron Dev
+mission: Turn ambitious ideas into working software
+focus:
+  - Full-stack development
+  - Cloud & DevOps
+  - Automation & creative engineering
+status: Building. Learning. Upgrading.
+```
+
+> **“The suit is just hardware. The real power is the mind building it.”**
+
+I enjoy exploring software engineering, building useful projects, and experimenting with modern developer tools. This profile is my workshop, where ideas become code and every project is a new suit upgrade.
+
+---
+
+## ⚡ `02 // ARC REACTOR: TECH CORE`
+
+<div align="center">
+
+### 🔥 Programming Languages
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,php&theme=dark" alt="JavaScript TypeScript Python Java C++ PHP" />
+
+### 🖥️ Frontend Systems
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&theme=dark" alt="React Next.js HTML CSS Tailwind Bootstrap" />
+
+### 🧠 Backend Intelligence
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js Express" />
+
+### 🗃️ Data Vault
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite&theme=dark" alt="MySQL PostgreSQL MongoDB Redis SQLite" />
+
+### ☁️ Armor Deployment
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins&theme=dark" alt="Docker Kubernetes AWS Google Cloud Azure Jenkins" />
+
+### 🛠️ Workshop Tools
+<img src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite&theme=dark" alt="Git VS Code Figma Postman Webpack Vite" />
+
+</div>
+
+---
+
+## 📡 `03 // J.A.R.V.I.S. ANALYTICS`
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=balajibathini&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F6B93B&text_color=E6EDF3&icon_color=E62429&ring_color=E62429" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=balajibathini&layout=compact&hide_border=true&bg_color=0D1117&title_color=F6B93B&text_color=E6EDF3" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=balajibathini&theme=dark&hide_border=true&background=0D1117&ring=E62429&fire=F6B93B&currStreakLabel=F6B93B&sideLabels=E6EDF3&dates=8B949E" alt="GitHub contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=balajibathini&bg_color=0d1117&color=f6b93b&line=e62429&point=ffffff&area=true&hide_border=true" width="98%" alt="GitHub activity graph" />
+
+</div>
+
+---
+
+## 🏆 `04 // HALL OF ARMOR`
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=balajibathini&theme=onestar&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" width="100%" alt="GitHub achievements" />
+
+</div>
+
+---
+
+## 🚀 `05 // CURRENT MISSIONS`
+
+- 🔧 **BUILD:** Create useful, polished applications.
+- 🧪 **EXPERIMENT:** Explore new technologies and developer workflows.
+- ☁️ **DEPLOY:** Improve cloud, container, and automation skills.
+- 🤝 **COLLABORATE:** Learn from and contribute to developer communities.
+
+<!-- Replace this section with links to your best repositories as you publish them. -->
+
+---
+
+## 📬 `06 // OPEN A SECURE CHANNEL`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/balajibathini)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle)
+[![Email](https://img.shields.io/badge/EMAIL-E62429?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
+
+**`J.A.R.V.I.S. STATUS: READY FOR THE NEXT MISSION.`**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f6b93b,45:d71920,100:080b14&height=120&section=footer" width="100%" alt="Red and gold footer" />
+
+</div>
